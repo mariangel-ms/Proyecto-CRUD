@@ -1,4 +1,4 @@
-# API de Gestión de Cursos 📚
+# Gestión de Cursos 📚
 
 Esta es una API RESTful construida con **Node.js** y **Express** que permite la gestión y consulta de cursos educativos, divididos en dos dominios principales: Programación y Matemáticas. 
 
