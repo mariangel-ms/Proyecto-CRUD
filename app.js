@@ -8,7 +8,7 @@ app.use(express.json());
 
 //Routers
 const routerProgramacion = require("./routers/programacion.js");
-app.use("/api/cursos/programacion", routerProgramacion);
+app.use("/api/cursos/programacion", routerProgramacion); // Se coloca la ruta del router
  
 const routerMatematicas = require("./routers/matematicas.js");
 app.use("/api/cursos/matematicas", routerMatematicas);

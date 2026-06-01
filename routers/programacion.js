@@ -1,7 +1,7 @@
 //Importacion
 const express = require("express");
-const routerProgramacion = express.Router();
-routerProgramacion.use(express.json());
+const routerProgramacion = express.Router(); // Crea el router
+routerProgramacion.use(express.json()); // Es para convertirlo en un objeto
 
 const { infoCursos } = require("../datos/cursos.js");
 const programacion = infoCursos.programacion;
@@ -45,11 +45,6 @@ routerProgramacion.get("/:lenguaje/:nivel", (request, response) => {
 //POST
 routerProgramacion.post("/", (request, response) => {
   let cursoNuevo = request.body;
-
-  //Validar si no esta vacio el curso
-  if (!cursoNuevo.id || !cursoNuevo.titulo) {
-    return response.status(400).send("Error, datos del curso incompletos.");
-  }
 
   //Ver si el curso que se va agregar tiene el mismo id que otro
   const cursoMismoId = programacion.find((curso) => curso.id == cursoNuevo.id);

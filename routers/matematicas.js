@@ -1,6 +1,6 @@
 const express = require("express");
-const routerMatematicas = express.Router();
-routerMatematicas.use(express.json());
+const routerMatematicas = express.Router(); // Crea el router
+routerMatematicas.use(express.json()); // Es para convertirlo en un objeto
 
 const { infoCursos } = require("../datos/cursos.js");
 const matematicas = infoCursos.matematicas;
