@@ -15,7 +15,7 @@ app.use("/api/cursos/matematicas", routerMatematicas);
 
 // 3. RUTAS BÁSICAS
 app.get("/", (request, response) => {
-  response.send("Primera rutaaaa");
+  response.send("Bienvenido");
 });
 
 app.get("/api/cursos", (request, response) => {
